@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin</title>
+ <link rel="icon" href="pick.jpg" type="image/icon type">
+</head>
+<style>
+body {background-color: powderblue;}
+</style>
+<body>
+<center>
+<a href="createparent.php">createparent </a></li>
+<a href="createfirst_born.php">createfirst_born </a></li>
+ <a href="createsecond_born.php">createsecond_born </a></li>
+ <a href="createthird_born.php">createthird_born </a></li>
+ <a href="createfourth_born.php">createfourth_born </a></li>
+ <a href="createfifth_born.php">createfifth_born </a></li>
+ <a href="createsixth_born.php">createsixth_born </a></li>
+<h1 style="color:blue;">ADMIN DATA</h1>
+<p style="color:red;">PLESE INPUT YOUR DETAILS BELOW THANKS FOR THE COOPERATION</p>
+
+ <form action="createadminprocess.php" method="post">
+  <label for="name">Name:</label><br>
+   <input type="text" id="name" name="name"><br>
+      <label for="address">Address:</label><br>
+  <input type="text" id="address" name="address" ><br>
+   <label for="email">Email:</label><br>
+   <input type="text" id="email" name="email" ><br>
+    
+  <input type="submit" name="create" value="add" class="btn btn-primary">
+  
+</form> 
+
+<P> </P>
+ 
+</center>
+
+</body>
+</html>
